@@ -57,7 +57,7 @@ More sophisticated reduction rules could be possible but we restricted to those 
 
 The bibtex files should be written with UTF8 encoding, but maybe it is better if accents are avoided.  Long bibtex identifiers are preferred in the form Authors:year:title-prefix.  The BibDesk program can automatically generate those identifiers.
 
-Results are mentioned in the Annote field, separated by newlines. Trailing double backslashes will be removed if present.  A result is expected to be of the form `\$problem-name\$ result`, where `result` is a text in an unrestricted format.  Whenever the text contains one of the strings `NP, hard, $\backslash$geq` or >= then it is considered as a negative result. Otherwise it is considered as a positive result.
+Results are mentioned in the Annote field, separated by newlines. Trailing double backslashes will be removed if present.  A result is expected to be of the form `$problem-name$ result`, where `result` is a text in an unrestricted format.  Whenever the text contains one of the strings `NP, hard, \geq` or >= then it is considered as a negative result. Otherwise it is considered as a positive result.
 
 A negative result could be an NP-hardness proof, or APX-hardness proof, or a lower bound on the approximation ratio or on the competitive ratio.  A positive result could be some algorithm, one could even mention available benchmarks or implementations here.
 
@@ -71,7 +71,7 @@ We choose $j$ for jobs, and $i$ for machines, and $k$ for the operations of a jo
 
 ## Multipurpose machines
 
-There is this model where a job $j$ can only be scheduled on one out of an allowed set of machines $S_j\subseteq \{1,\ldots,m\}$.  Such a model is a special case of the unrelated machine environment $R$ with the restriction $p_{ij}\in\{p_j,\infty\}$.  We decide for the later notation.  BTW, this model is often used to show lower bounds for the unrelated machine model, and even though it is a special case often it captures the whole difficulty of the model.
+There is this model where a job $j$ can only be scheduled on one out of an allowed set of machines $S_j\subseteq \{1,\ldots,m\}$.  Such a model is a special case of the unrelated machine environment $R$ with the restriction $p_{ij}\in\\{p_j,\infty\\}$.  We decide for the later notation.  BTW, this model is often used to show lower bounds for the unrelated machine model, and even though it is a special case often it captures the whole difficulty of the model.
 
 ## Preemption
 
