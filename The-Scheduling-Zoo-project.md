@@ -71,7 +71,7 @@ We choose $j$ for jobs, and $i$ for machines, and $k$ for the operations of a jo
 
 ## Multipurpose machines
 
-There is this model where a job $j$ can only be scheduled on one out of an allowed set of machines $S_j\subseteq \{1,\ldots,m\}$.  Such a model is a special case of the unrelated machine environment $R$ with the restriction $p_{ij}\in\\{p_j,\infty\\}$.  We decide for the later notation.  BTW, this model is often used to show lower bounds for the unrelated machine model, and even though it is a special case often it captures the whole difficulty of the model.
+There is this model where a job $j$ can only be scheduled on one out of an allowed set of machines $S_j\subseteq \\{1,\ldots,m\\}$.  Such a model is a special case of the unrelated machine environment $R$ with the restriction $p_{ij}\in\\{p_j,\infty\\}$.  We decide for the later notation.  BTW, this model is often used to show lower bounds for the unrelated machine model, and even though it is a special case often it captures the whole difficulty of the model.
 
 ## Preemption
 
