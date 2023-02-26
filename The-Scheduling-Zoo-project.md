@@ -2,6 +2,14 @@
 
 The project consists of a searchable bibliography in the area of scheduling problems. Many scheduling problems can be specified in a particular $\alpha|\beta|\gamma$ notation. The Bibtex entries of the bibliography have annotations stating for each problem the published result. Results can be positive (an algorithm) or negative (an NP-hardness proof, a lower bound on approximation ratio or competitive ratio). Reduction rules define a partial order on the problems, indicating which problem generalizes which problem. Hence when you search for a particular problem, the webpage can show you results for generalizations or particular cases.
 
+# Notation
+
+The following reduction rules are used in order to decide if a problem A is a particular case of a problem B.  We adopted a simple mechanism which might not capture all possible reductions between the problems, but which is simple.  First the problems names are viewed as vectors, associating values to different fields.  The fields correspond the pop up selection boxes from the start page, and are called type, number of machines, precedence relation etc.  Then problem B dominates problem A if in every field the value of A dominates the value of B.
+
+    Fieldwise dominance is defined by the following relations. Some relations depend on some boolean expression formulated on the presence or absence of some values in B.  For example a problem defined on one machine is a particular of a problem B defined on 2 machines, if the specification of B allows to use dummy jobs that block one of the machines.
+
+- See the reduction rules [here](http://schedulingzoo.lip6.fr/dot.html)
+
 # History
 
 - Lageweg et al. (1981), (1982) developed a computer program MSPCLASS for an automatic classification of scheduling problems.
