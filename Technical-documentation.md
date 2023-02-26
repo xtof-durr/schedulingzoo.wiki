@@ -57,6 +57,10 @@ There is this model where a job $j$ can only be scheduled on one out of an allow
 
 Preemption is a natural in the presence of release times. However there are a bunch of results without release times and preemption, in the context of flow job or precedence relation on identical parallel machines.  We use the notation `pmtn`.
 
+## Number of machines
+
+Internally the manchine environement 1 is replaced by P;1. This allows the reduction rule from P;2 to P;1. When the problem name is showed in the webpage or in the BibTeX file, the semicolon is removed as in "P2|...". And for the particular case "P;1|..", the problem name becomes "1|...".
+
 ## To be added later
 
 - Job families $fmls$  from Pinedo p.32.
