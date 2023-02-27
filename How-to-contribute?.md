@@ -1,0 +1,40 @@
+The bibliography consists of different BibTeX files located in the directory `bib/`. Each BibTeX entry has a field `ANNOTE`, describing the published results. Each result is written in a separate line, ending with `\\`. A result consists of a problem name, followed by a text. At this moment, results are classified into positive and negative results, simply by searching for some patterns in the next, such as "NP" or "hard" for example.
+
+If you want to contribute, simply upload a new annotated BibTeX file into the `bib/` directory. GitHub will run a verification script upon each `push`.   Hence if you made some error in the problem specification, you will be alerted immediatly. The BibTeX files will are pushed manually to the [schedulingzoo](http://schedulingzoo.lip6.fr/) website, so you should be patient before your results appear in the website.
+
+If you have to extend the documentation, then you need to edit the `notation.xml` file. Read the technical documentation for this.
+
+## Example
+
+We want to add some results related to *communication delays*. So we add a new file name `dagstuhl2023.bib`, and add results from Sami Davie's talk. It appears that we need to extend the notation.
+
+Some results hold only for an unlimited number of machines. I guess we would use the notation $m=n$, because we will never use more than one machine per job. But in the literature this was denoted as the $P\infty$ machine 
+
+So we add a line to the `bib/notation.xml` file, in the section `<field name="number of machines"`.
+   
+            <choice value="\infty" requires="advanced and P" explanation="Unlimited number of machines available.">
+
+The attribute `requires` indicates that this choice in the search form will appear only in the advanced mode (and not show in the simplified mode), and also only appear if the identical machines environment `P` was selected. The `explanation` attribute is a help text that will show when hoovering over the choice button, and also appear in the yellow explanation box, once the `search` button is pressed.
+
+We also need to add some reduction rules. Clearly, having an unlimited number of machines is less restrictive than having a given number $m$ of machines. But beware. This only means that the objective value in the $P\infty$ environment is upper bounded by the objective value for the more restrictive $P$ environment. However for $P\infty$ we can assume that we have $n=m$ machines, one per job.  We can artificially block some machines by adding arbitrary long jobs, that need to be scheduled alone on a dedicated machines. Hence in the  $n=m$ environment we can *simulate* an environment with any smaller given number of machines. This motivates the following reduction rule, which we add the `reductions` section.
+
+            <reduction from="" to="\infty" />
+
+Now for communication delays, we add another field.
+
+            `<field name="communication delay" requires="advanced and precedence relation">
+                <choice value=""            explanation="no communication delay"  />
+                <choice value="c=1"         explanation="unit communication delay. COMMUNICATIONDELAY" />
+                <choice value="c"           explanation="communication delay. COMMUNICATIONDELAY" />
+            </field>`
+
+and the corresponding reduction rules
+
+        <reduction from="" to="c=1" />
+        <reduction from="c=1" to="c" />       
+
+The string `COMMUNICATIONDELAY` in the choice explanations above will be replaced by a string that explains the communication delays in general. It is specified by the following line, right at the beginning of the notation file in the `aliases` section.
+
+        <replace from="COMMUNICATIONDELAY" to="In a machine problem with communication delay for every job pair $i\prec j$ in the precedence relation, if the jobs are executed on different machines, then job $j$ can start only at least $c$ units after the completion of job $i$.  Default communication delay is zero." />
+
+
