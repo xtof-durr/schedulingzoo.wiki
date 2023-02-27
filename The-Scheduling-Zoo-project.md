@@ -14,7 +14,7 @@ Fieldwise dominance is defined by the following relations. Some relations depend
 
 - Lageweg et al. (1981), (1982) developed a computer program MSPCLASS for an automatic classification of scheduling problems.
 - In 1994, S. Plaggenborg developped new a program, which generated the content of [this](http://www2.informatik.uni-osnabrueck.de/knust/class/) webpage, hosted at the Osnabrück University, maintained by Sigrid Knust and Peter Brucker. Peter [died](https://link.springer.com/article/10.1007/s10951-013-0366-5) in 2013, we miss him.
-- The scheduling zoo went first online in July 2006. It uses the bibliography of the Osnabrück webpage, and presents the results in a different, searchable form. However it does not permit to identify the maximal and minimal open problems, which an interesting feature of the Osnabrück webpage.
+- The scheduling zoo went first online in July 2006. It uses the bibliography of the Osnabrück webpage, and presents the results in a different, searchable form. However it does not permit to identify the maximal and minimal open problems, which is an interesting feature of the Osnabrück webpage.
 - A serious update was made in January 2016.
 - Since February 2023 the project is hosted at GitHub, making it easier for the community to contribute.
 
