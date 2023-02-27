@@ -8,13 +8,13 @@ If you have to extend the documentation, then you need to edit the `notation.xml
 
 We want to add some results related to *communication delays*. So we add a new file name `dagstuhl2023.bib`, and add results from Sami Davie's talk. It appears that we need to extend the notation.
 
-Some results hold only for an unlimited number of machines. I guess we would use the notation $m=n$, because we will never use more than one machine per job. But in the literature this was denoted as the $P\infty$ machine 
+Some results hold only for an unlimited number of machines. I guess we would use the notation $m=n$, because we will never use more than one machine per job. But in the literature this was denoted as the $P\infty$ environment.
 
 So we add a line to the `bib/notation.xml` file, in the section `<field name="number of machines"`.
    
             <choice value="\infty" requires="advanced and P" explanation="Unlimited number of machines available.">
 
-The attribute `requires` indicates that this choice in the search form will appear only in the advanced mode (and not show in the simplified mode), and also only appear if the identical machines environment `P` was selected. The `explanation` attribute is a help text that will show when hoovering over the choice button, and also appear in the yellow explanation box, once the `search` button is pressed.
+The attribute `requires` indicates that this choice will appear in the search form only in the advanced mode (and not show in the simplified mode), and also only appear if the identical machines environment `P` is selected. The `explanation` attribute is a help text that will show when hoovering over the choice button, and also appear in the yellow explanation box, once the `search` button is pressed.
 
 We also need to add some reduction rules. Clearly, having an unlimited number of machines is less restrictive than having a given number $m$ of machines. But beware. This only means that the objective value in the $P\infty$ environment is upper bounded by the objective value for the more restrictive $P$ environment. However for $P\infty$ we can assume that we have $n=m$ machines, one per job.  We can artificially block some machines by adding arbitrary long jobs, that need to be scheduled alone on a dedicated machines. Hence in the  $n=m$ environment we can *simulate* an environment with any smaller given number of machines. This motivates the following reduction rule, which we add the `reductions` section.
 
