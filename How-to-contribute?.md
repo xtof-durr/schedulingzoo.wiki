@@ -1,6 +1,6 @@
 The bibliography consists of different BibTeX files located in the directory `bib/`. Each BibTeX entry has a field `ANNOTE`, describing the published results. Each result is written in a separate line, ending with `\\`. A result consists of a problem name, followed by a text. At this moment, results are classified into positive and negative results, simply by searching for some patterns in the next, such as "NP" or "hard" for example.
 
-If you want to contribute, simply upload a new annotated BibTeX file into the `bib/` directory. GitHub will run a verification script upon each `push`.   Hence if you made some error in the problem specification, you will be alerted immediatly. The BibTeX files will are pushed manually to the [schedulingzoo](http://schedulingzoo.lip6.fr/) website, so you should be patient before your results appear in the website.
+If you want to contribute, simply upload a new annotated BibTeX file into the `bib/` directory. GitHub will run a verification script upon each `push`.   Hence if you made some error in the problem specification, you will be alerted immediately. The BibTeX files will are pushed manually to the [schedulingzoo](http://schedulingzoo.lip6.fr/) website, so you should be patient before your results appear in the website.
 
 If you have to extend the documentation, then you need to edit the `bib/notation.xml` file. Read the technical documentation for this.
 
@@ -51,6 +51,8 @@ and the corresponding reduction rules
 
         <reduction from="" to="c=1" />
         <reduction from="c=1" to="c" />       
+
+The first reduction rule needs some explanation. If we have an algorithm to solve the $c=1$ case, then we could use it to solve the $c=0$ case. We just need to multiply the job length by some arbitrary large constant $M$. This is equivalent to keep the original job length and set $c$ to $1/M$. This is not a formal reduction, but let's accept it for simplicity.
 
 The string `COMMUNICATIONDELAY` in the choice explanations above will be replaced by a string that explains the communication delays in general. It is specified by the following line, right at the beginning of the notation file in the `aliases` section.
 
