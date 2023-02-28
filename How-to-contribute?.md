@@ -8,21 +8,20 @@ If you have to extend the documentation, then you need to edit the `bib/notation
 
 We want to add some results related to *communication delays*. So we add a new file name `communication_delay.bib`, and add entries like this one
 
-> @inproceedings{davies_scheduling_2021,
-> 	address = {USA},
-> 	series = {{SODA} '21},
-> 	title = {Scheduling with {Communication} {Delays} via {LP} {Hierarchies} and {Clustering} {II}: {Weighted} {Completion} {Times} on {Related} {Machines}},
-> 	isbn = {978-1-61197-646-5},
-> 	abstract = {We consider the problem of scheduling jobs with precedence constraints on related machines to minimize the weighted sum of completion times, in the presence of communication delays. In this setting, denoted by Q {\textbar} prec, c {\textbar} ΣwjCj, if two dependent jobs are scheduled on different machines, then at least c units of communication delay time must pass between their executions. Our main result is an O(log4 n)-approximation algorithm for the problem. As a byproduct of our result, we also obtain an O(log3 n)-approximation algorithm for the problem of minimizing makespan Q {\textbar} prec, c {\textbar} Cmax, which improves upon the O(log5 n/ log log n)-approximation algorithm due to a recent work of Maiti et al. [MRS+20].},
-> 	booktitle = {Proceedings of the {Thirty}-{Second} {Annual} {ACM}-{SIAM} {Symposium} on {Discrete} {Algorithms}},
-> 	publisher = {Society for Industrial and Applied Mathematics},
-> 	author = {Davies, Sami and Kulkarni, Janardhan and Rothvoss, Thomas and Tarnawski, Jakub and Zhang, Yihao},
-> 	year = {2021},
-> 	note = {event-place: Virtual Event, Virginia},
-> 	pages = {2958--2976},
-> 	ANNOTE={$Q|prec;c|\sum w_jC_j$ has a randomized expected polynomial time $O(M^2 \log^2 n)$-approxation, where $M = log(s_\max/s_\min)$ is the logarithm of the ratios between the fastest and slowest machine.\\
->             $Q|prec;c;p_j=1|\sum w_jC_j$ has a randomized expected polynomial time $O(M \log^2 n)$-approxation, where $M = log(s_\max/s_\min)$ is the logarithm of the ratios between the fastest and slowest machine.}
-> }
+    @inproceedings{davies_scheduling_2021,
+ 	address = {USA},
+ 	series = {{SODA} '21},
+ 	title = {Scheduling with {Communication} {Delays} via {LP} {Hierarchies} and {Clustering} {II}: {Weighted} {Completion} {Times} on {Related} {Machines}},
+ 	isbn = {978-1-61197-646-5},
+ 	booktitle = {Proceedings of the {Thirty}-{Second} {Annual} {ACM}-{SIAM} {Symposium} on {Discrete} {Algorithms}},
+ 	publisher = {Society for Industrial and Applied Mathematics},
+ 	author = {Davies, Sami and Kulkarni, Janardhan and Rothvoss, Thomas and Tarnawski, Jakub and Zhang, Yihao},
+ 	year = {2021},
+ 	note = {event-place: Virtual Event, Virginia},
+ 	pages = {2958--2976},
+ 	ANNOTE={$Q|prec;c|\sum w_jC_j$ has a randomized expected polynomial time $O(M^2 \log^2 n)$-approxation, where $M = log(s_\max/s_\min)$ is the logarithm of the ratios between the fastest and slowest machine.\\
+             $Q|prec;c;p_j=1|\sum w_jC_j$ has a randomized expected polynomial time $O(M \log^2 n)$-approxation, where $M = log(s_\max/s_\min)$ is the logarithm of the ratios between the fastest and slowest machine.}
+    }
 
 It is a BibTeX entry, with a special field called "ANNOTE". The value of the field can consist of several lines, one for each result, separated by `\\` and newline. Each result starts with the problem name, formated exactly using the notation, followed by some text.
 
@@ -42,7 +41,7 @@ We also need to add some reduction rules. Clearly, having an unlimited number of
 
 Now for communication delays, we add another field.
 
-            `<field name="communication delay" requires="advanced and precedence relation">
+            <field name="communication delay" requires="advanced and precedence relation">
                 <choice value=""            explanation="no communication delay"  />
                 <choice value="c=1"         explanation="unit communication delay. COMMUNICATIONDELAY" />
                 <choice value="c"           explanation="communication delay. COMMUNICATIONDELAY" />
