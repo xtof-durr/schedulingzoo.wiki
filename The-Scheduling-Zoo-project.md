@@ -18,3 +18,8 @@ Fieldwise dominance is defined by the following relations. Some relations depend
 - A serious update was made in January 2016.
 - Since February 2023 the project is hosted at GitHub, making it easier for the community to contribute.
 
+# Most results are taken from the following books.
+
+![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/brucker.jpg)
+![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/brucker-knust.jpg)
+![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/pinedo.jpg)
