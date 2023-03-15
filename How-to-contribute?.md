@@ -1,4 +1,4 @@
-The bibliography consists of different BibTeX files located in the directory `bib/`. Each BibTeX entry has a field `ANNOTE`, describing the published results. Each result is written in a separate line, ending with `\\`. A result consists of a problem name, followed by a text. At this moment, results are classified into positive and negative results, simply by searching for some patterns in the next, such as "NP" or "hard" for example.
+The bibliography consists of different BibTeX files located in the directory `bib/`. Each BibTeX entry has a field `ANNOTE`, describing the published results. Each result is written in a separate line, each ending with `\\`, except for the last line. A result consists of a problem name, followed by a text. At this moment, results are classified into positive and negative results, simply by searching for some patterns in the next, such as "NP" or "hard" for example.
 
 If you want to contribute, simply upload a new annotated BibTeX file into the `bib/` directory. GitHub will run a verification script upon each `push`.   Hence if you made some error in the problem specification, you will be alerted immediately. The BibTeX files will are pushed manually to the [schedulingzoo](http://schedulingzoo.lip6.fr/) website, so you should be patient before your results appear in the website.
 
@@ -27,11 +27,11 @@ It is a BibTeX entry, with a special field called "ANNOTE". The value of the fie
 
 It appears that we need to extend the notation.
 
-Some results hold only for an unlimited number of machines. I guess we would use the notation $m=n$, because we will never use more than one machine per job. But in the literature this was denoted as the $P\infty$ environment.
+Some results hold only for an unlimited number of machines. I guess we could use the notation $m=n$, because we will never use more than one machine per job. But in the literature this was denoted as the $P\infty$ environment.
 
 So we add a line to the `bib/notation.xml` file, in the section `<field name="number of machines"`.
    
-            <choice value="\infty" requires="advanced and P" explanation="Unlimited number of machines available.">
+            <choice value="\infty" requires="advanced and P" explanation="Unlimited number of machines available." />
 
 The attribute `requires` indicates that this choice will appear in the search form only in the advanced mode (and not show in the simplified mode), and also only appear if the identical machines environment `P` is selected. The `explanation` attribute is a help text that will show when hoovering over the choice button, and also appear in the yellow explanation box, once the `search` button is pressed.
 
