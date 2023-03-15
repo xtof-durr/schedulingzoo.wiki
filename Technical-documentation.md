@@ -4,7 +4,7 @@
 
 A problem is specified in the $\alpha|\beta|\gamma$ notation.  Since its introduction, researchers extended it to include more and more problems.  Today the notation is not standardized.  In the literature a problem can be found denoted with different notations.  In particular the two books from the community, by Pinedo, and by Brucker and Knust use different notations. We try to meet both notations in order to include in the zoo results from these authors.
 
-In an abstract language, the notation consists of fields, and each field can have different values.  The presence of some fields can be conditioned on the presence on some values. For example the field \texttt{processing time} can have the value $p_j=p$ only when the value $P$ is present in the problem specification, and does not make sense in the $Q$ execution environment for example, where the value $p_{ij}=p$ is to be used.
+In an abstract language, the notation consists of fields, and each field can have different values.  The presence of some fields can be conditioned on the presence on some values. For example the field `processing time` can have the value $p_j=p$ only when the value $P$ is present in the problem specification, and does not make sense in the $Q$ execution environment for example, where the value $p_{ij}=p$ is to be used.
 
 ## Syntax of the notation specification
 
