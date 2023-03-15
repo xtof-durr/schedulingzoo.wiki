@@ -10,7 +10,7 @@ In an abstract language, the notation consists of fields, and each field can hav
 
 The notation is specified in an XML document, called `notation.xml`.  This document is both used to generate the HTML form of the zoo and the search engine.  The generator is a python program called `extract.py`, which can take different arguments to choose the generated output.  A `Makefile` generates all the necessary files.
 
-The root of the XML document is called `notation` and has exactly 3 childs: `aliases`, `form` and `reductions`.
+The root of the XML document is called `notation` and has exactly 3 children: `aliases`, `form` and `reductions`.
 
 The `aliases` node contains tags with text constants to be replaced in the explanation and the requires attributes.
 
