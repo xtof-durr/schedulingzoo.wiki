@@ -45,7 +45,7 @@ Now for communication delays, we add another field.
                 <choice value=""            explanation="no communication delay"  />
                 <choice value="c=1"         explanation="unit communication delay. COMMUNICATIONDELAY" />
                 <choice value="c"           explanation="communication delay. COMMUNICATIONDELAY" />
-            </field>`
+            </field>
 
 and the corresponding reduction rules
 
