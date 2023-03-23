@@ -63,7 +63,7 @@ For complex reductions, the `from` and `to` attribute are semicolon separated li
 
 ### Transitive closure 
 
-Reductions obtained by transitivity are generated as follows. Simple reductions for the same field are considered as arcs in a directed graph. The transitive closure is computed for each of these graphs, i.e. if there are arcs (u,v) and (v,w), then the arc (u,w) in added to the transitive closure. For complex reductions for the same support vector the transitive closure is computed as well.
+Reductions obtained by transitivity are generated as follows. Simple reductions for the same field are considered as arcs in a directed graph. The transitive closure is computed for each of these graphs, i.e. if there are arcs (u,v) and (v,w), then the arc (u,w) in added to the transitive closure. For complex reductions with the same support vector, the transitive closure is computed as well.
 
 Then complex reductions are augmented with simple reductions. We explain how this is done on a small example: If we have a complex reduction from $(u_1,v_1)$ to $(u_2,v_2)$ and say simple reductions from $u_0$ to $u_1$, from $u_2$ to $u_3$ and from $v_2$ to $v_3$, then this generates a complex reduction from $(u_0,v_2)$ to $(u_3,v_3)$.
 
