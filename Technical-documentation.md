@@ -51,7 +51,7 @@ Both field and choice nodes can have a `requires` attribute. This specifies unde
 
 A word in this expression (which is not a keyword) is evaluated to True either if it is present in the problem name, meaning it has been selected in some field in the HTML form, or if it is a field name with a non empty selected choice.  If the expression is false, the form or the choice is hidden from the webpage.  If all choices of a field are hidden, the field itself is hidden as well.  It is ok for words in this expression to have spaces as for example in `advanced and precedence relation`.
 
-The `reductions` node consists of a sequence of `reduction` nodes, each with an attribute `from` and `to`.  The given values must belong to the same field as specified in the `form` part above.  It means that a problem with the `from  value is a particular case of the problem with the `to` value. Transitive reductions do not to be specified explicitly.  An attribute `explanation` can be used to document this reduction, but will be ignored by `extract.py` script.
+The `reductions` node consists of a sequence of `reduction` nodes, each with an attribute `from` and `to`.  It means that a problem with the `from`  value is a particular case of the problem with the `to` value. Transitive reductions do not to be specified explicitly.  An attribute `explanation` can be used to document this reduction, but will be ignored by `extract.py` script.
 
 ## Reductions
 
