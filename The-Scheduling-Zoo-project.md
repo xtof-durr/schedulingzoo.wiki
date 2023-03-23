@@ -20,6 +20,6 @@ Fieldwise dominance is defined by the following relations. Some relations depend
 
 # Most results are taken from the following books.
 
-![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/brucker.jpg)
-![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/brucker-knust.jpg)
-![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/pinedo.jpg)
+![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/images/brucker.jpg)
+![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/images/brucker-knust.jpg)
+![](https://raw.githubusercontent.com/xtof-durr/schedulingzoo/main/images/pinedo.jpg)
