@@ -8,7 +8,8 @@ The following reduction rules are used in order to decide if a problem A is a pa
 
 Fieldwise dominance is defined by the following relations. Some relations depend on some boolean expression formulated on the presence or absence of some values in B.  For example a problem defined on one machine is a particular of a problem B defined on 2 machines, if the specification of B allows to use dummy jobs that block one of the machines.
 
-- See the reduction rules [here](http://schedulingzoo.lip6.fr/dot.html). They are automatically generated from the notation file.
+- See the [reduction rules](http://schedulingzoo.lip6.fr/dot.html). They are automatically generated from the notation file.
+- See the [statistics](http://schedulingzoo.lip6.fr/stat.html) on the number of usages of the different values in the notation.
 
 # History
 
