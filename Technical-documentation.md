@@ -2,7 +2,7 @@
 
 The input data to the scheduling zoo consists of annoted bibtex files, and a notation file `notation.xml`. 
 
-The programs of the scheduling zoo consists mainly of 3 Python scripts.
+The programs of the scheduling zoo consist mainly of 3 Python scripts.
 
 - `extract.py` parses the input data and generates all the necessary files for the scheduling zoo webpage.
 - `search.py` takes a problem in command line argument and generates an HTML document with the search results
