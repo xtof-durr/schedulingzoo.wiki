@@ -41,7 +41,7 @@ Each child of the `form` node is a `section` node, which corresponds basically t
 
 Optional section attribute `add_separator` is used to insert the pipe "|" in the problem name.
 
-A section contains several fields.  Each field has a name as it appears in the HTML file.  Field attribute `mandatory="True"` specifies that a value needs to be selected for that field.  Otherwise leaving it blank is a valid option.  The attribute `hide` is used for the interface selection field, to indicated that it is not part of the problem name.  Another attribute `separation="False"` can be added, to specify that this field should not be separated from the previous field by a semicolon in the problem name.  This applies to the number of machines as in `P3` and to the time lags as in `prec(l)`.
+A section contains several fields.  Each field has a name as it appears in the HTML file.  The attribute `hide` is used for the interface selection field, to indicated that it is not part of the problem name.  Another attribute `separation="False"` can be added, to specify that this field should not be separated from the previous field by a semicolon in the problem name.  This applies to the number of machines as in `P3` and to the time lags as in `prec(l)`.
 
 A field contains several choices that translate into a radio button choice for that field in the HTML form.  Every choice has a name. This name should be written in LaTeX format, as in an inline math formula.  The $<$ sign is problematic in an XML file, also we decided to use only $\leq$ and $>$ as comparators. A choice name can contain spaces, but should not have two consecutive spaces, nor trailing or leading spaces.
 
