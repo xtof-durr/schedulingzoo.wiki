@@ -23,7 +23,7 @@ The interaction between these files are summarized in the following illustration
 
 ## Vocabulary
 
-A problem is typically specified in the $\alpha|\beta|\gamma$ notation.  For problems with fixed parameters, an extended $\alpha|\beta|\gamma|\delta$ notation is used. Here $\alpha$ stands for the machine environment, $\beta$ for constraints, $\gamma$ for the objective value and $\delta$ for fixed parameters.
+A problem is typically specified in the $\alpha|\beta|\gamma$ notation.  Here $\alpha$ stands for the machine environment, $\beta$ for constraints, $\gamma$ for the objective value.
 
 Since the introduction of the notation, researchers regularly extended it to include more and more problems.  Today the notation is not standardized.  In the literature a problem can be found denoted with different notations.  In particular two important books from the community, by Pinedo, and by Brucker and Knust use different notations. We try to meet both notations in order to include in the zoo results from these authors.
 
@@ -83,27 +83,6 @@ Results are mentioned in the `Annote` field, separated by newlines. Trailing dou
 
 A negative result could be an NP-hardness proof, or APX-hardness proof, or a lower bound on the approximation ratio or on the competitive ratio.  A positive result could be some algorithm, one could even mention available benchmarks or implementations.
 
-## Choices in the notation
-
-### Indices
-
-We choose $j$ for jobs, and $i$ for machines, and $k$ for the operations of a job in the flow job problem.
-
-### Multipurpose machines
-
-There is this model where a job $j$ can only be scheduled on one out of an allowed set of machines $S_j\subseteq \\{1,\ldots,m\\}$.  Such a model is a special case of the unrelated machine environment $R$ with the restriction $p_{ij}\in\\{p_j,\infty\\}$.  We decide for the later notation.  BTW, this model is often used to show lower bounds for the unrelated machine model, and even though it is a special case often it captures the whole difficulty of the model.
-
-### Preemption
-
-Preemption is a natural in the presence of release times. However there are a bunch of results without release times and preemption, in the context of flow job or precedence relation on identical parallel machines.  We use the notation `pmtn`.
-
-### Number of machines
-
-Internally the manchine environement 1 is replaced by P;1. This allows the reduction rule from P;2 to P;1. When the problem name is showed in the webpage or in the BibTeX file, the semicolon is removed as in "P2|...". And for the particular case "P;1|..", the problem name becomes "1|...".
-
-### Unlimited number of machines
-
-Some problems assume that there is an unlimited amount of machines. It could be enough to consider as many machines as there are jobs. Some authors denoted this condition as $\overline{P}|...$ or $P_{\infty}|...$. We addopted the later notation.
  
 ## To be added later
 
