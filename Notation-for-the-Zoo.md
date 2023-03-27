@@ -18,7 +18,7 @@ Internally the manchine environement 1 is replaced by P;1. This allows the reduc
 
 # Unlimited number of machines
 
-Some problems assume that there is an unlimited amount of machines. It could be enough to consider as many machines as there are jobs. Some authors denoted this condition as $\overline{P}|...$ or $P_{\infty}|...$. We addopted the later notation.
+Some problems assume that there is an unlimited amount of machines. It could be enough to consider as many machines as there are jobs. Some authors denoted this condition as $\overline{P}|...$ or $P_\infty|...$. We addopted the later notation.
 
 # Parallel batches
 
