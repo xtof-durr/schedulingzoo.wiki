@@ -79,7 +79,7 @@ The following illustration summarizes how reductions between problems are determ
 
 ## Syntax of the bibtex files
 
-The bibtex files should be written with UTF8 encoding, but maybe it is better if accents are avoided.  Long bibtex identifiers are preferred in the form Authors:year:title-prefix.  The BibDesk program can automatically generate those identifiers.
+The bibtex files should be written with UTF8 encoding, but maybe it is better if accents are avoided.  Long bibtex identifiers are preferred in the form Authors:year:title-prefix.  The [BibDesk](https://bibdesk.sourceforge.io/) program can automatically generate those identifiers.
 
 Results are mentioned in the `Annote` field, separated by newlines. Trailing double backslashes will be removed if present.  A result is expected to be of the form `$problem-name$ result`, where `result` is a free text.  Whenever the text contains one of the strings `NP, hard, \geq` or >= then it is considered as a negative result. Otherwise it is considered as a positive result.
 
