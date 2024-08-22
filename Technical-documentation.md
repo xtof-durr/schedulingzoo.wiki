@@ -23,7 +23,7 @@ The interaction between these files are summarized in the following illustration
 
 ## Vocabulary
 
-A problem is typically specified in the $\alpha|\beta|\gamma$ notation.  Here $\alpha$ stands for the machine environment, $\beta$ for constraints, $\gamma$ for the objective value. For parameterized complexity results we use an extended notation in form $\alpha|\beta|\gamma\:[\delta]$, where $\delta$ stand for selected parameters of the problem.
+A problem is typically specified in the $\alpha|\beta|\gamma$ notation.  Here $\alpha$ stands for the machine environment, $\beta$ for constraints, $\gamma$ for the objective value. For parameterized complexity results we use an extended notation in form $\alpha|\beta|\gamma [\delta]$, where $\delta$ stand for selected parameters of the problem.
 
 Since the introduction of the notation, researchers regularly extended it to include more and more problems.  Today the notation is not standardized.  In the literature a problem can be found denoted with different notations.  In particular two important books from the community, by Pinedo, and by Brucker and Knust use different notations. We try to meet both notations in order to include in the zoo results from these authors.
 
