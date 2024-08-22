@@ -27,13 +27,13 @@ A problem is typically specified in the $\alpha|\beta|\gamma$ notation.  Here $\
 
 Since the introduction of the notation, researchers regularly extended it to include more and more problems.  Today the notation is not standardized.  In the literature a problem can be found denoted with different notations.  In particular two important books from the community, by Pinedo, and by Brucker and Knust use different notations. We try to meet both notations in order to include in the zoo results from these authors.
 
-In an abstract language, the notation consists of *fields*, and each field can have different values.  The presence of some fields can be conditioned on the presence on some values. For example the field `processing time` can have the value $p_j=p$ only when the value $P$ is present in the problem specification, and does not make sense in the $Q$ execution environment for example, where the value $p_{ij}=p$ is to be used.
+In an abstract language, the notation consists of *fields*, and each field can have different values.  The presence of some fields can be conditioned on the presence on some values. For example the field `processing time` can have the value $p_j=p$ only when the value $P$ is present in the problem specification. This values does not make sense in the $Q$ execution environment for example, where the value $p_{ij}=p$ is to be used instead.
 
 ## Syntax of the notation specification
 
 The notation is specified in an XML document, called `notation.xml`.  This document is both used to generate the HTML form of the zoo and the data for the search engine.  
 
-An XML document is text file representing a tree. Notes have names and attributes. The root is called `notation` and has exactly 3 children: `aliases`, `form` and `reductions`.
+An XML document is a text file representing a tree. Nodes have names and attributes. The root is called `notation` and has exactly 3 children: `aliases`, `form` and `reductions`.
 
 The `aliases` node contains tags with text constants to be replaced in the `explanation` and the `requires` attributes. 
 
