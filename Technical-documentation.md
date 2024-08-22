@@ -59,7 +59,9 @@ We distinguish between two types of reduction rules.
 
 For simple reductions, the `from` and `to` attribute are values of the same field. For example in `<reduction from="P" to="Q" />` both values belong to the same field `type`.
 
-For complex reductions, the `from` and `to` attribute are semicolon separated lists of values. These lists need to have the same length, and the i-th value in the `from` attribute should belong to the same field as the i-th value in the `to` field. From these lists a `support` will be generated, which is a list of corresponding field names. If the both i-th values are empty strings, then it is not possible to determine the i-th field. In this case the empty string should be replaced by the string "not fieldname". Example: `<reduction from="1;not processing times;not preemption" to="2;not processing times;not preemption" />`. The idea of this reduction is that one can simulate a single machine problem type with 2 machines, by blocking one machine with a long job. But this works only if jobs cannot be preempted, and if there are no restriction on job sizes.
+For complex reductions, the `from` and `to` attribute are semicolon separated lists of values. These lists need to have the same length, and the i-th value in the `from` attribute should belong to the same field as the i-th value in the `to` field. From these lists a `support` will be generated, which is a list of corresponding field names. If the both i-th values are empty strings, then it is not possible to determine the i-th field. In this case the empty string should be replaced by the string "not fieldname". 
+
+> Example: `<reduction from="1;not processing times;not preemption" to="2;not processing times;not preemption" />`. The idea of this reduction is that one can simulate a single machine problem type with 2 machines, by blocking one machine with a long job. But this works only if jobs cannot be preempted, and  if there are no restriction on job sizes.
 
 ### Transitive closure 
 
