@@ -25,3 +25,6 @@ We extended the notation to describe the possibility to reject jobs.
 * $\sum_{j \in accept} C_j$. Sum of completion time among accepted jobs.
 * $\\#accept$. Number of accepted jobs. For FPT results.
 * $e_{\max}$. Maximum rejection cost. For FPT results.
+
+We also added:
+* $rank((p_{ij}))$. Rank of the processing time matrix with $p_{ij}$ in row (machine) $i$ and column (job) $j$.
