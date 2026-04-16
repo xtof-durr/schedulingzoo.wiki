@@ -15,3 +15,13 @@ They also have a result of the form
 * $P|M_j;\textrm{prec};r_j,d_j=d|C_{\max} [\textrm{pw}(I),p_{\max}]$ is fixed parameter tractable.
 The problem is that in the zoo, currently $d_j$ stands for due-dates, and we cannot enter results with deadlines yet, which are denoted by $\bar d_j$ by the way.
 
+## April 16, 2026
+
+We added a [page](https://schedulingzoo.lip6.fr/all.php) which lists all entries in the zoo. This can be used to spot some mistakes in the zoo.
+
+We extended the notation to describe the possibility to reject jobs.
+* $e_j$ is the rejection cost of job $j$. Once this is selected, we have the following possibilities.
+* $\sum_{j \in reject} e_j \leq B$. Constraining the total reject cost to stay within a given budget $B$.
+* $\sum_{j \in accept} C_j$. Sum of completion time among accepted jobs.
+* $#accept$. Number of accepted jobs. For FPT results.
+* $e_{\max}$. Maximum rejection cost. For FPT results.
