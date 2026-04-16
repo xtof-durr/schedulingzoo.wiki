@@ -23,5 +23,5 @@ We extended the notation to describe the possibility to reject jobs.
 * $e_j$ is the rejection cost of job $j$. Once this is selected, we have the following possibilities.
 * $\sum_{j \in reject} e_j \leq B$. Constraining the total reject cost to stay within a given budget $B$.
 * $\sum_{j \in accept} C_j$. Sum of completion time among accepted jobs.
-* $\#accept$. Number of accepted jobs. For FPT results.
+* $\\#accept$. Number of accepted jobs. For FPT results.
 * $e_{\max}$. Maximum rejection cost. For FPT results.
